@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Admin User",
+    "username": "admin",
+    "password": "admin123",
+    "email": "admin@techcart.com",
+    "role": "admin"
+  },
+  {
+    "id": 2,
+    "name": "Sasi Vaishnav",
+    "username": "vaishnav",
+    "password": "user123",
+    "email": "vaishnav@gmail.com",
+    "role": "user"
+  },
+  {
+    "id": 3,
+    "name": "Max Verstappen",
+    "username": "max",
+    "password": "max123",
+    "email": "max@gmail.com",
+    "role": "user"
+  }
+]

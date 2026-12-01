@@ -1,0 +1,52 @@
+.review-container {
+  max-width: 700px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,.1);
+}
+
+.review-image {
+  width: 220px;
+  display: block;
+  margin: auto;
+}
+
+.review-container label {
+  display: block;
+  margin-top: 20px;
+  font-weight: 600;
+}
+
+.review-container select,
+.review-container textarea {
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px;
+  font-size: 16px;
+}
+
+.review-container button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 14px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 8px;
+  font-size: 17px;
+  cursor: pointer;
+}
+.back-btn {
+  background: none !important;
+  border: none !important;
+  color: #2563eb !important;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 20px;
+  width: auto !important;
+  padding: 0 !important;
+  display: inline-block;
+}

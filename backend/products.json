@@ -1,0 +1,272 @@
+[
+  {
+  "id": 1,
+  "name": "MacBook Pro 14-inch",
+  "brand": "Apple",
+  "color": "Space Black",
+  "category": "Laptop",
+  "price": 129999,
+  "status": "Active",
+  "stock": 25,
+  "description": "Apple MacBook Pro 14-inch powered by the M3 Pro chip with Liquid Retina XDR display and exceptional battery life.",
+  "image": "/images/Macbook14.jpeg",
+
+  "screenSize": "14 inch",
+  "displayQuality": "Liquid Retina XDR",
+  "graphics": "Apple 18-Core GPU",
+  "os": "macOS Sequoia",
+
+  "storage": "512 GB SSD",
+  "ram": "18 GB",
+  "processor": "Apple M3 Pro",
+  "battery": "Up to 18 Hours",
+
+  "features": [
+    "Backlit Keyboard",
+    "Fingerprint Reader",
+    "Thunderbolt 4",
+    "Wi-Fi 7"
+  ],
+
+  "included": [
+    "MacBook Pro 14-inch",
+    "70W USB-C Power Adapter",
+    "MagSafe Charging Cable",
+    "User Guide"
+  ]
+},
+
+  {
+    "id": 2,
+    "name": "iPhone 17 Pro",
+    "brand": "Apple",
+    "color": "Natural Titanium",
+    "category": "Smartphone",
+    "price": 89999,
+    "status": "Active",
+    "stock": 25,
+    "description": "iPhone featuring the A19 Pro chip, titanium design, advanced AI features and excellent cameras.",
+    "image": "/images/Iphone17.jpeg",
+
+    "displaySize": "6.3 inch",
+    "displayType": "Super Retina XDR OLED",
+    "rearCamera": "48MP + 12MP + 12MP",
+    "frontCamera": "12MP",
+    "processor": "Apple A19 Pro",
+    "ram": "12GB",
+    "storage": "256GB",
+    "battery": "4200mAh",
+
+    "included": [
+      "iPhone 17 Pro",
+      "USB-C Charging Cable",
+      "Documentation"
+    ]
+  },
+    {
+    "id": 3,
+    "name": "Sony WH-1000XM5",
+    "brand": "Sony",
+    "color": "Black",
+    "category": "Audio",
+    "price": 6999,
+    "status": "Active",
+    "stock": 25,
+    "description": "Premium wireless noise cancelling headphones with industry-leading ANC and outstanding sound quality.",
+    "image": "/images/Sonywh1000.jpeg",
+
+    "bluetoothVersion": "Bluetooth 5.3",
+    "driverSize": "30 mm",
+    "batteryLife": "40 Hours",
+    "earTipSize": "Medium",
+    "waterResistance": "IPX4",
+
+    "features": [
+      "Active Noise Cancellation",
+      "Transparency Mode",
+      "Spatial Audio",
+      "Fast Charging"
+    ],
+
+    "included": [
+      "Sony WH-1000XM5 Headphones",
+      "Carrying Case",
+      "USB-C Charging Cable",
+      "3.5mm Audio Cable"
+    ]
+  },
+
+  {
+    "id": 4,
+    "name": "MacBook Pro 16-inch",
+    "brand": "Apple",
+    "color": "Silver",
+    "category": "Laptop",
+    "price": 149999,
+    "status": "Active",
+    "stock": 25,
+    "description": "Powerful 16-inch MacBook Pro with Apple M3 Max chip, Liquid Retina XDR display and exceptional performance.",
+    "image": "/images/Macbook16.jpeg",
+
+    "screenSize": "16.2 inch",
+    "processor": "Apple M3 Max",
+    "ram": "36GB",
+    "storage": "1TB SSD",
+    "gpu": "Apple 40-Core GPU",
+    "weight": "2.1 kg",
+    "os": "macOS",
+    "keyboard": "Backlit Magic Keyboard",
+
+    "features": [
+      "Backlit Keyboard",
+      "Fingerprint Reader",
+      "Thunderbolt 4",
+      "Wi-Fi 7"
+    ],
+
+    "included": [
+      "MacBook Pro 16-inch",
+      "140W USB-C Power Adapter",
+      "MagSafe Charging Cable",
+      "Documentation"
+    ]
+  },
+    {
+    "id": 5,
+    "name": "iPhone 15 Pro",
+    "brand": "Apple",
+    "color": "Blue Titanium",
+    "category": "Smartphone",
+    "price": 69999,
+    "status": "Active",
+    "stock": 25,
+    "description": "Premium iPhone with titanium build, A17 Pro chip, advanced cameras and all-day battery life.",
+    "image": "/images/Iphone15.jpeg",
+
+    "displaySize": "6.1 inch",
+    "displayType": "Super Retina XDR OLED",
+    "rearCamera": "48MP + 12MP + 12MP",
+    "frontCamera": "12MP",
+    "processor": "Apple A17 Pro",
+    "ram": "8GB",
+    "storage": "256GB",
+    "battery": "3274mAh",
+
+    "features": [
+      "5G",
+      "Face Unlock",
+      "Wireless Charging",
+      "Fast Charging",
+      "IP68 Water Resistant"
+    ],
+
+    "included": [
+      "iPhone 15 Pro",
+      "USB-C Charging Cable",
+      "SIM Tool",
+      "User Guide"
+    ]
+  },
+
+  {
+    "id": 6,
+    "name": "Sony WH-1000XM5 Lite",
+    "brand": "Sony",
+    "color": "White",
+    "category": "Audio",
+    "price": 3999,
+    "status": "Active",
+    "stock": 25,
+    "description": "Budget-friendly Sony wireless headphones with balanced sound and long battery life.",
+    "image": "/images/Sonywhxm4.jpeg",
+
+    "bluetoothVersion": "Bluetooth 5.2",
+    "driverSize": "30 mm",
+    "batteryLife": "30 Hours",
+    "earTipSize": "Medium",
+    "waterResistance": "IPX4",
+
+    "features": [
+      "Fast Charging",
+      "Voice Assistant",
+      "Multipoint Connection"
+    ],
+
+    "included": [
+      "Sony Headphones",
+      "USB Charging Cable",
+      "Quick Start Guide"
+    ]
+  },
+    {
+    "id": 7,
+    "name": "Samsung Galaxy Z Flip 5",
+    "brand": "Samsung",
+    "color": "Mint",
+    "category": "Smartphone",
+    "price": 89999,
+    "status": "Active",
+    "stock": 25,
+    "description": "Samsung foldable smartphone with a compact design, Snapdragon processor, flagship cameras, and Flex Mode.",
+    "image": "/images/Samsungzflip.jpeg",
+
+    "displaySize": "6.7 inch",
+    "displayType": "Dynamic AMOLED 2X",
+    "rearCamera": "12MP + 12MP",
+    "frontCamera": "10MP",
+    "processor": "Snapdragon 8 Gen 2",
+    "ram": "8GB",
+    "storage": "256GB",
+    "battery": "3700mAh",
+
+    "features": [
+      "5G",
+      "NFC",
+      "Face Unlock",
+      "Fast Charging",
+      "Dual SIM"
+    ],
+
+    "included": [
+      "Samsung Galaxy Z Flip 5",
+      "USB-C Charging Cable",
+      "SIM Eject Tool",
+      "Documentation"
+    ]
+  },
+
+  {
+    "id": 8,
+    "name": "Sony WH-980XM8",
+    "brand": "Sony",
+    "color": "Black",
+    "category": "Audio",
+    "price": 11999,
+    "status": "Active",
+    "stock": 25,
+    "description": "Next-generation premium wireless headphones with improved ANC, Hi-Res Audio and crystal-clear voice calls.",
+    "image": "/images/Sonywh980x.jpeg",
+
+    "bluetoothVersion": "Bluetooth 5.4",
+    "driverSize": "40 mm",
+    "batteryLife": "45 Hours",
+    "earTipSize": "Medium",
+    "waterResistance": "IPX5",
+
+    "features": [
+      "Active Noise Cancellation",
+      "Transparency Mode",
+      "Spatial Audio",
+      "Voice Assistant",
+      "Fast Charging",
+      "Wireless Charging"
+    ],
+
+    "included": [
+      "Sony WH-980XM8 Headphones",
+      "Premium Carry Case",
+      "USB-C Charging Cable",
+      "Audio Cable"
+    ]
+  }
+]
